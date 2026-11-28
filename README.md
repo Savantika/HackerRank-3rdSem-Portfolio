@@ -1,6 +1,11 @@
 
 # HackerRank – 3rd Semester Portfolio
 
+## HackerRank Profile
+
+[Visit my HackerRank Profile]
+(https://www.hackerrank.com/profile/savantika20076)
+
 ## Overview
 This repository contains my Python 3 solutions to five HackerRank programming challenges completed as part of Activity 8.
 
